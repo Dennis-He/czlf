@@ -10,9 +10,9 @@ document.getElementsByClassName = function(cl) {
     return retnode;
 }
 var MyMar;
-var speed = 1; //速度，越大越慢
-var spec = 1; //每次滚动的间距, 越大滚动越快
-var ipath = 'images/'; //图片路径
+var speed = 1; //閫熷害锛岃秺澶ц秺鎱?
+var spec = 1; //姣忔婊氬姩鐨勯棿璺? 瓒婂ぇ婊氬姩瓒婂揩
+var ipath = 'images/'; //鍥剧墖璺緞
 var thumbs = document.getElementsByClassName('thumb_img');
 for (var i=0; i<thumbs.length; i++) {
     thumbs[i].onmouseover = function () {jQuery('main_img').src=this.rel; jQuery('main_img').link=this.link;};

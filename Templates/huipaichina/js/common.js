@@ -1,5 +1,5 @@
 $(document).ready(function(){
-	//限制图片
+	//闄愬埗鍥剧墖
 	$(".news_content img").load(function(i,n){
 		var w = $(this).width();
 		if(w > 930) {
@@ -17,7 +17,7 @@ $(document).ready(function(){
 		//alert(w);
 	});
 	
-	// 关于汉德森 >> 公司历程
+	// 鍏充簬姹夊痉妫?>> 鍏徃鍘嗙▼
 	var idxx = 0;
 	var ww = $(".history_list01 li").outerWidth(true);
 	var lenl = $(".history_list01 li").length;
@@ -40,7 +40,7 @@ $(document).ready(function(){
 		var pleft = parseInt($(".history_list01").css('left'));
 		//alert(pleft);
 		if(pleft<0){
-			//移动
+			//绉诲姩
 			$(".history_list01").animate({ left : '+='+ww}, "slow");
 		}
 		$(".p_right").fadeTo('slow',1);
@@ -71,7 +71,7 @@ $(document).ready(function(){
 		var plen = parseInt(ww*lenl);
 		
 		if(pleft+plen>862){
-			//移动
+			//绉诲姩
 			$(".history_list01").animate({ left : '-='+ww}, 'slow');
 		}
 		
@@ -82,8 +82,7 @@ $(document).ready(function(){
 		$(".history_tr_"+idxx).show();
 	});
 	
-	//新闻中心 >> 视频资讯- 看视频
-	$(".news_pic02 a").click(function(){
+	//鏂伴椈涓績 >> 瑙嗛璧勮- 鐪嬭棰?	$(".news_pic02 a").click(function(){
 		var url=$(this).attr('value');
 		flv_show(url);
 	})
@@ -96,7 +95,7 @@ $(document).ready(function(){
 		flv_show(url);
 	})
 	
-	//新闻中心 >> 视频资讯- 切换
+	//鏂伴椈涓績 >> 瑙嗛璧勮- 鍒囨崲
 	var id = 0;
 	var w = $(".news_list03_ul li").outerWidth(true);
 	var len = $(".news_list03_ul li").length;
@@ -117,7 +116,7 @@ $(document).ready(function(){
 		var pleft = parseInt($(".news_list03_ul").css('left'));
 		//alert(pleft);
 		if(pleft<0){
-			//移动
+			//绉诲姩
 			$(".news_list03_ul").animate({ left : '+='+w}, "slow");
 		}
 		$(".news_right").fadeTo('slow',1);	
@@ -140,14 +139,14 @@ $(document).ready(function(){
 		}
 		var plen = parseInt(w*len);
 		if(pleft+plen>877){
-			//移动
+			//绉诲姩
 			$(".news_list03_ul").animate({ left : '-='+w}, 'slow');
 		}
 		$(".news_left").fadeTo('slow',1);
 		
 	});
 	
-	//人力资源 >> 招聘信息
+	//浜哄姏璧勬簮 >> 鎷涜仒淇℃伅
 	$(".recruitment_kuang").css("display","none");
 	$(".recruitment_kuang").eq(0).css("display","block");
 	$(".title_color").click(function(){
@@ -160,7 +159,7 @@ $(document).ready(function(){
 		}
 	})
 	
-	//关于汉德森 >> 宣传视频
+	//鍏充簬姹夊痉妫?>> 瀹ｄ紶瑙嗛
 	$(".video_list a").click(function(){
 		var title=$(this).find('img').attr("title");
 		var video=$(this).find('img').attr("name");
@@ -190,7 +189,7 @@ $(document).ready(function(){
 		var pleft = parseInt($(".video_list").css('top'));
 		//alert(pleft);
 		if(pleft<0){
-			//移动
+			//绉诲姩
 			$(".video_list").animate({ top : '+='+w}, "slow");
 		}
 		$(".d_right").fadeTo('slow',1);	
@@ -223,7 +222,7 @@ $(document).ready(function(){
 		var plen = parseInt(w*len);
 			
 		if(pleft+plen>502){
-			//移动
+			//绉诲姩
 			$(".video_list").animate({ top : '-='+w}, 'slow');
 		}
 		$(".d_left").fadeTo('slow',1);
@@ -237,7 +236,7 @@ $(document).ready(function(){
 		about_flv(video);
 	});
 	
-	//留言提交
+	//鐣欒█鎻愪氦
 	$("#liuy_frm").submit(function(){
 		var data = getFormData("#liuy_frm");
 		data['cmd'] = 'liuyan';
@@ -249,14 +248,14 @@ $(document).ready(function(){
 			dataType:'json',
 			url:'ajax.php',
 			error:function (XMLHttpRequest, textStatus, errorThrown) {alert(errorThrown);
-			   $("#walt").html("保存留言失败，稍后再试").css({left:offset.left+80,top:offset.top}).show(function(){walt_fadeOut();});
+			   $("#walt").html("淇濆瓨鐣欒█澶辫触锛岀◢鍚庡啀璇?).css({left:offset.left+80,top:offset.top}).show(function(){walt_fadeOut();});
 			},
 			success:function(msg){
 				if(msg == null) 
-					msg.err = msg+"保存留言失败，稍后再试";
+					msg.err = msg+"淇濆瓨鐣欒█澶辫触锛岀◢鍚庡啀璇?;
 				else{
 					if(msg.error== 1) {
-						msg.error = "您的留言已经成功保存，我们将与您联系！";
+						msg.error = "鎮ㄧ殑鐣欒█宸茬粡鎴愬姛淇濆瓨锛屾垜浠皢涓庢偍鑱旂郴锛?;
 						document.liuy_frm.reset();
 					}
 				}
@@ -281,7 +280,7 @@ function about_flv(video){
 			mast += '</object>';
 			$(".video_bg").html(mast);
 		}else{
-			alert("视频不存在");
+			alert("瑙嗛涓嶅瓨鍦?);
 		}
 }
 function flv_show(url){
@@ -305,7 +304,7 @@ function flv_show(url){
 			$(".flash_show").css("top","0px");
 			$(".flash_show").css("border","4px red solid");
 		}else{
-			alert("视频不存在");
+			alert("瑙嗛涓嶅瓨鍦?);
 		}
 		
 		

@@ -40,13 +40,13 @@ netscape.security.PrivilegeManager.enablePrivilege("UniversalXPConnect");
   
 }catch (e){   
   
-alert( "¸Ã²Ù×÷±»ä¯ÀÀÆ÷¾Ü¾ø£¬Èç¹ûÏëÆôÓÃ¸Ã¹¦ÄÜ£¬ÇëÔÚµØÖ·À¸ÄÚÊäÈë about:config,È»ºó½«Ïî signed.applets.codebase_principal_support Öµ¸ÃÎªtrue" );   
+alert( "è¯¥æ“ä½œè¢«æµè§ˆå™¨æ‹’ç»ï¼Œå¦‚æœæƒ³å¯ç”¨è¯¥åŠŸèƒ½ï¼Œè¯·åœ¨åœ°å€æ å†…è¾“å…¥ about:config,ç„¶åå°†é¡¹ signed.applets.codebase_principal_support å€¼è¯¥ä¸ºtrue" );   
   
 }   
   
 }   
   
-if(window.confirm("ÄãÈ·¶¨ÒªÉèÖÃ"+url+"ÎªÊ×Ò³Âğ£¿")==1){   
+if(window.confirm("ä½ ç¡®å®šè¦è®¾ç½®"+url+"ä¸ºé¦–é¡µå—ï¼Ÿ")==1){   
   
 var prefs = Components.classes['@mozilla.org/preferences-service;1'].getService(Components.interfaces.nsIPrefBranch);   
   
