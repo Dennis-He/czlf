@@ -1,0 +1,13 @@
+/* CSS Document */
+
+
+
+.left-pro{ margin-left:30PX;}
+.left-pro .t1{width:190px;float:left}
+.left-pro .t2{width:609px;text-indent:0;float:left; height:420px; background:url(../images/product_bg1.jpg); padding:3px 0px 0px 75px;}
+.left-pro .t2 img{text-indent:0;}
+#showArea img{cursor:pointer;display:block;margin-bottom:5px;width:154px;padding:1px;border:2px solid #ccc;height:121px;float:left}
+#main_img{cursor:pointer;display:block}
+#gotop{cursor:pointer;display:block;margin-left:69px}
+#gobottom{cursor:pointer;display:block;margin-left:69px}
+#showArea{height:329px;margin:10px;overflow:hidden}

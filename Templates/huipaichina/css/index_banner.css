@@ -1,0 +1,52 @@
+/* CSS Document */
+
+  /*È«ÆÁbanner*/
+     #full-screen-slider { width:100%; height:500px; float:left; position:relative;}
+     #slides { display:block; width:100%; height:500px; list-style:none; padding:0; margin:0; position:relative}
+     #slides li { display:block; width:100%; height:100%; list-style:none; padding:0; margin:0; position:absolute}
+     #slides li a { display:block; width:100%; height:100%; text-indent:-9999px}
+     #pagination { display:block; list-style:none; position:absolute; left:50%; top:470px; z-index:9900;  padding:5px 15px 5px 0; margin:0}
+     #pagination li { display:block; list-style:none; width:10px; height:10px; float:left; margin-left:15px; border-radius:5px; background:#FFF }
+     #pagination li a { display:block; width:100%; height:100%; padding:0; margin:0;  text-indent:-9999px;}
+     #pagination li.current { background:#ba292e}
+  /*È«ÆÁbanner*/ 
+  
+/*tab*/
+OL LI {
+	MARGIN: 8px
+}
+#con {
+	FONT-SIZE: 12px; MARGIN: 0px auto; WIDTH: 330px;
+}
+#tags {
+	WIDTH: 330px; PADDING-TOP: 0px; HEIGHT: 24px;
+}
+#tags LI {
+	 FLOAT: left; HEIGHT: 25px; margin-right:10px;
+}
+#tags LI A {
+	FLOAT: left; COLOR: #898989; LINE-HEIGHT: 20px; HEIGHT: 24px; TEXT-DECORATION: none;
+	text-align:center; font-size:12px; font-weight:bold;width:80px;
+	
+}
+
+#tags LI.selectTag {
+	POSITION: relative; HEIGHT: 24px; background:url(../images/tab_hover.jpg);
+}
+#tags LI.selectTag A {
+	COLOR: #FFF;HEIGHT: 24px; width:80px;
+}
+#tagContent {
+	BACKGROUND-COLOR: #fff; border-top:none; padding:5px;
+}
+#tagContent h1{
+padding:5px;}
+#tagContent h1 span{
+float:right;}
+.tagContent {
+	DISPLAY: none;  WIDTH: 320px; COLOR: #5c5c5c; HEIGHT: 280px
+}
+#tagContent DIV.selectTag {
+	DISPLAY: block
+}
+/*tab*/
